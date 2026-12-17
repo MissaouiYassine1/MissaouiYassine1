@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Yassine Missaoui, Full-Stack and Mobile Developer, Project Manager" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=70A5FD&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Mobile+App+Developer;Desktop+App+Developer;Web+Designer;Database+Architect;Agentic+AI+Developer;BI+Developer;Project+Manager+%7C+PO+%26+SM;QA+%26+Software+Testing;Python+Automation" alt="Full-Stack Developer, Mobile App Developer, Desktop App Developer, Web Designer, Database Architect, Agentic AI Developer, BI Developer, Project Manager, Product Owner, Scrum Master, QA, Python Automation" />
+<!--img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=70A5FD&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Mobile+App+Developer;Desktop+App+Developer;Web+Designer;Database+Architect;Agentic+AI+Developer;BI+Developer;Project+Manager+%7C+PO+%26+SM;QA+%26+Software+Testing;Python+Automation" alt="Full-Stack Developer, Mobile App Developer, Desktop App Developer, Web Designer, Database Architect, Agentic AI Developer, BI Developer, Project Manager, Product Owner, Scrum Master, QA, Python Automation" /-->
 
 <br/>
 
