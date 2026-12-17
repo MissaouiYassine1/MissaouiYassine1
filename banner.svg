@@ -5,30 +5,30 @@
       <stop offset="1" stop-color="#0050b0"/>
     </linearGradient>
 
-    <!-- Chaque rôle est révélé lettre par lettre dans sa tranche de 2 secondes (cycle total 16 s) -->
-    <clipPath id="k0"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.044;0.124;0.1245;1" values="0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k1"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.125;0.169;0.249;0.2495;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k2"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.294;0.374;0.3745;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k3"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.375;0.419;0.499;0.4995;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k4"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.5;0.544;0.624;0.6245;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k5"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.625;0.669;0.749;0.7495;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k6"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.75;0.794;0.874;0.8745;1" values="0;0;520;520;0;0"/></rect></clipPath>
-    <clipPath id="k7"><rect x="110" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.875;0.919;0.999;0.9995;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <!-- Chaque rôle est révélé dans sa tranche de 2 secondes (cycle total 16 s), centré en x=500 -->
+    <clipPath id="k0"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.044;0.124;0.1245;1" values="0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k1"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.125;0.169;0.249;0.2495;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k2"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.25;0.294;0.374;0.3745;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k3"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.375;0.419;0.499;0.4995;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k4"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.5;0.544;0.624;0.6245;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k5"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.625;0.669;0.749;0.7495;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k6"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.75;0.794;0.874;0.8745;1" values="0;0;520;520;0;0"/></rect></clipPath>
+    <clipPath id="k7"><rect x="240" y="150" width="0" height="56"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.875;0.919;0.999;0.9995;1" values="0;0;520;520;0;0"/></rect></clipPath>
   </defs>
 
   <rect width="1000" height="260" fill="url(#bg)"/>
   <path d="M0 215 C 300 175, 700 240, 1000 195 L1000 260 L0 260 Z" fill="#0b2a4a" opacity="0.5"/>
   <path d="M0 232 C 300 195, 700 252, 1000 215 L1000 260 L0 260 Z" fill="#0d1117"/>
 
-  <text x="110" y="100" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Yassine Missaoui</text>
-  <text x="110" y="140" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#d4f1ff">Computer Engineering Student | Project Manager · PO · SM</text>
+  <text x="500" y="100" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Yassine Missaoui</text>
+  <text x="500" y="140" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#d4f1ff">Computer Engineering Student | Project Manager · PO · SM</text>
 
-  <text clip-path="url(#k0)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Full-Stack Developer</text>
-  <text clip-path="url(#k1)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Mobile App Developer</text>
-  <text clip-path="url(#k2)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Desktop App Developer</text>
-  <text clip-path="url(#k3)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Web Designer</text>
-  <text clip-path="url(#k4)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Database Architect</text>
-  <text clip-path="url(#k5)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Agentic AI Developer</text>
-  <text clip-path="url(#k6)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">BI Developer</text>
-  <text clip-path="url(#k7)" x="110" y="190" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">QA &amp; Software Testing</text>
+  <text clip-path="url(#k0)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Full-Stack Developer</text>
+  <text clip-path="url(#k1)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Mobile App Developer</text>
+  <text clip-path="url(#k2)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Desktop App Developer</text>
+  <text clip-path="url(#k3)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Web Designer</text>
+  <text clip-path="url(#k4)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Database Architect</text>
+  <text clip-path="url(#k5)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Agentic AI Developer</text>
+  <text clip-path="url(#k6)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">BI Developer</text>
+  <text clip-path="url(#k7)" x="500" y="190" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff">QA &amp; Software Testing</text>
 </svg>
